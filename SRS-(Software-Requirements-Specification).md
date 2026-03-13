@@ -23,4 +23,25 @@ The user stories for this project have been interrupted utilizing the lesson cur
 
 ## 3. Functional Requirements (FR)
 
+| ID | Description | Parent |
+| --- | --- | --- |
+| FR&#8209;110| The landing page shall have a header section at the top of the page  | US&#8209;110 |
+| FR&#8209;111 | The header shall include a navigation with three links. | US&#8209;110 |
+| FR&#8209;112 | Each link in the navigation will link to each of the three sections (excluding the hero) on the page | US&#8209;110 |
+| FR&#8209;113 | The header shall include the companies name. | US&#8209;110 |
+| FR&#8209;120 | The page shall have a services section. | US&#8209;120 |
+| FR&#8209;121 | The services section shall contain a heading text with the title "Services". | US&#8209;120 |
+| FR&#8209;122 | The services section shall contain contain four (4) cards under the title, each relating to a different service the company provides. | US&#8209;120 |
+| FR&#8209;123 | Each services card shall have an image relating to the type of service. | US&#8209;120 |
+| FR&#8209;124 | Each services card shall have a text description, underneath the image, that is a brief description of what the service is. | US&#8209;120 |
+| FR&#8209;130 | A mission statement section shall appear underneath the services section | US&#8209;130 |
+| FR&#8209;131 | The mission statement section shall include text stating the company's mission statement | US&#8209;130 |
+| FR&#8209;132 | The mission statement section shall include the text "A Cut Above" next to the mission statement | US&#8209;130 |
+| FR&#8209;140 | A contact section shall be located under the mission statement section. | US&#8209;140 |
+| FR&#8209;141 | The contact section shall contain a heading text with the word "Contact". | US&#8209;140 |
+| FR&#8209;142 | The contact section shall provide the companies contact information. | US&#8209;140 |
+| FR&#8209;143 | The contact section shall contain a button labeled "Email" | US&#8209;140 |
+
+
+
 ## 4. Non-Functional Requirements (NFR)

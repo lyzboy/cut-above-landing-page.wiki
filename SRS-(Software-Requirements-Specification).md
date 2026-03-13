@@ -50,3 +50,8 @@ These requirements have be determined as necessary based upon the provided User 
 
 
 ## 4. Non-Functional Requirements (NFR)
+The non-function requirements will define the constraints and quality attributes of the A Cut Above landing page. These requirements will specify how the page performs under specific conditions ensuring a high-quality user experience across a range of devices.
+
+|ID |Category|Requirement Description|Metic/Goal|
+|---|--------|-----------------------|----------|
+|NFR&#8209;100|Performance|On Google Lighthouse (desktop), the system shall achieve a performance score above the specified threshold| Score >= 90|

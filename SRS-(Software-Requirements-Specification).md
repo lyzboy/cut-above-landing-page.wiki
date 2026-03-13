@@ -30,10 +30,6 @@ These requirements have be determined as necessary based upon the provided User 
 | FR&#8209;101 | The Hero shall contain a primary heading describing the business's core services. | US&#8209;100 |
 | FR&#8209;102 | The Hero shall contain a sub-text section the includes a brief overview of additional services the business provides | US&#8209;100 |
 | FR&#8209;103 | The Hero shall include an image relating to the services the business provides | US&#8209;100 |
-
-
-| ID | Description | Parent |
-| --- | --- | --- |
 | FR&#8209;110| The landing page shall have a header section at the top of the page  | US&#8209;110 |
 | FR&#8209;111 | The header shall include a navigation with three links. | US&#8209;110 |
 | FR&#8209;112 | Each link in the navigation will link to each of the three sections (excluding the hero) on the page | US&#8209;110 |

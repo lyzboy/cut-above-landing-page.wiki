@@ -22,7 +22,7 @@ The user stories for this project have been interrupted utilizing the lesson cur
 | US&#8209;140| As a potential customer I want to be presented with the company's contact information so I can contact the company if I decide to use their services. | High |
 
 ## 3. Functional Requirements (FR)
-These requirements have be determined as necessary based upon the provided User Stories.
+These requirements have be determined as necessary based upon the provided User Stories. They define what the page does and specifies its layout.
 
 | ID | Description | Parent |
 | --- | --- | --- |

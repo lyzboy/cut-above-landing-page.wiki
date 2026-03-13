@@ -22,6 +22,15 @@ The user stories for this project have been interrupted utilizing the lesson cur
 | US&#8209;140| As a potential customer I want to be presented with the company's contact information so I can contact the company if I decide to use their services. | High |
 
 ## 3. Functional Requirements (FR)
+These requirements have be determined as necessary based upon the provided User Stories.
+
+| ID | Description | Parent |
+| --- | --- | --- |
+| FR&#8209;100| The system shall display a Hero section at the top of the viewport, directly beneath the header | US&#8209;100 |
+| FR&#8209;101 | The Hero shall contain a primary heading describing the business's core services. | US&#8209;100 |
+| FR&#8209;102 | The Hero shall contain a sub-text section the includes a brief overview of additional services the business provides | US&#8209;100 |
+| FR&#8209;103 | The Hero shall include an image relating to the services the business provides | US&#8209;100 |
+
 
 | ID | Description | Parent |
 | --- | --- | --- |

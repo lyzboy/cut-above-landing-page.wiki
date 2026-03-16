@@ -12,9 +12,6 @@ The table below shows the component structure of the page based upon the functio
 
 ```mermaid
 info
-```
-
-```mermaid
 graph TD;
   Body((Body)) --> Header[Header: Logo + Nav];
   Body --> Hero[Hero Section: Text + Image];

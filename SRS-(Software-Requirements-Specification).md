@@ -54,4 +54,7 @@ The non-function requirements will define the constraints and quality attributes
 
 |ID |Category|Requirement Description|Metic/Goal|
 |---|--------|-----------------------|----------|
-|NFR&#8209;100|Performance|On Google Lighthouse (desktop), the system shall achieve a performance score above the specified threshold| Score >= 90|
+| NFR&#8209;301 | Performance | On Google Lighthouse (desktop), the system shall achieve a performance score above the specified threshold| Score >= 90 |
+| NFR&#8209;302 | Performance | The First Contentful Paint shall occur within an acceptable time frame on desktop | < 1 second |
+| NFR&#8209;303 | Performance | The First Contentful Paint shall occur within an acceptable time frame on mobile | < 1.5 seconds |
+| NFR&#8209;304 | Accessibility | The system shall adhere to the WCAG 2.1 Level AA standards for color constraint between text and background. | Ratio >= 4.5:1 |

@@ -3,6 +3,11 @@ The goal of this project is to create a desktop landing page. Although this proj
 
 # 2. Technology Stack and Rationale
 
+| Component | Technology | Rationale |
+|---|---|---|
+| Markup | HTML 5 | Semantic structure for accessibility |
+| Styling | CSS3 | Efficient layout management and alignment with flexbox |
+
 # 3. System Component Hierarchy
 
 # 4. Design System (Constants)

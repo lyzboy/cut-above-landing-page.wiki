@@ -11,7 +11,6 @@ The goal of this project is to create a desktop landing page. Although this proj
 The table below shows the component structure of the page based upon the function requirements (FR) found in the [SRS document](https://github.com/lyzboy/cut-above-landing-page/wiki/SRS-(Software-Requirements-Specification)). This strategy will satisfy FR-101 through FR-105.
 
 ```mermaid
-info
 graph TD;
   Body((Body)) --> Header[Header: Logo + Nav];
   Body --> Hero[Hero Section: Text + Image];

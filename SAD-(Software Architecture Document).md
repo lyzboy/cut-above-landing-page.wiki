@@ -8,7 +8,7 @@ The goal of this project is to create a desktop landing page. Although this proj
 | Styling | CSS3 | Efficient layout management and alignment with flexbox |
 
 # 3. System Component Hierarchy
-The table below shows the component structure of the page based upon the function requirements (FR) found in the [SRS document](https://github.com/lyzboy/cut-above-landing-page/wiki/SRS-(Software-Requirements-Specification)).
+The table below shows the component structure of the page based upon the function requirements (FR) found in the [SRS document](https://github.com/lyzboy/cut-above-landing-page/wiki/SRS-(Software-Requirements-Specification)). This strategy will satisfy FR-101 through FR-105.
 
 ```mermaid
 graph TD;
@@ -26,5 +26,38 @@ graph TD;
 ```
 
 # 4. Design System (Constants)
+This section shall define the system constants for the landing page's design. These colors have been chosen to meet the satisfy NFR-304.
+
+## 4.1 Color Palette
+
+- Primary: #8fb996
+- Secondary: #709775
+
+- Text: #3d3d3d
+- Text Secondary: #212121
+
+- Button BG: #314531
+- Button Text: #f3f3f3
+## 4.2 Typography
+This site will utilize google fonts Roboto as it's primary text.
+
+Robot -
+```css
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+```
+These fall back fonts wil be used in the order displayed below:
+
+- Arial
+- Helvetica
+- sans-serif
 
 # 5. File & Directory Structure
+The following file structure will be utilized within this project:
+
+```
+/
+├⎯ index.html
+├⎯ style.css
+├⎯ assets/
+    └⎯ images/
+```

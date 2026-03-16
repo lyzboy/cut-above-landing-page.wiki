@@ -12,4 +12,5 @@ The purposes of this repository are:
 The following documents outline the systems engineering lifecycle for this project. These documents include:
 - SRS (Software Requirements Specification) - Requirements and User Stories.
 - SAD (Software Architecture Document) - Layout strategies and tech stack.
+- Coding Execution.
 - Post-Mortem - A reflective analysis of the project's implementation.
